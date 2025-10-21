@@ -1,0 +1,151 @@
+intent,label,text
+Greeting,0,Hi!
+Greeting,0,Hello there!
+Greeting,0,Hey how are you doing?
+Greeting,0,Good day!
+Greeting,0,Good morning to you.
+Greeting,0,Howdy there!
+Greeting,0,Hey there!
+Greeting,0,How’s it going?
+Greeting,0,Hi do you have a minute?
+Greeting,0,Hello can I ask something?
+Greeting,0,Hey what’s up?
+Greeting,0,Hi I need some assistance.
+Greeting,0,Hello I’ve got a question.
+Greeting,0,Hi how’s everything going?
+Greeting,0,Hello I’m looking for help.
+Greeting,0,Hey do you have a moment?
+Greeting,0,Hi ready when you are.
+Greeting,0,Hello can you help me out?
+Greeting,0,Hey can we get started?
+Greeting,0,Hello I’m here now.
+Farewell,1,Goodbye now.
+Farewell,1,Bye-bye!
+Farewell,1,See ya later!
+Farewell,1,Take it easy!
+Farewell,1,I’ll catch you soon.
+Farewell,1,I’ve got to go bye.
+Farewell,1,Alright I’m off now.
+Farewell,1,I’ll see you soon.
+Farewell,1,Okay I’m leaving.
+Farewell,1,I’m out for now.
+Farewell,1,Thanks talk later.
+Farewell,1,Logging off bye!
+Farewell,1,Check in later see ya.
+Farewell,1,Alright I’ll be back.
+Farewell,1,I’ve got to run bye.
+Farewell,1,I’m all done take care.
+Positive Confirmation,2,Yes my name is John Doe and I’m A+.
+Positive Confirmation,2,Correct my name is Jane Smith O+.
+Positive Confirmation,2,Exactly Alex Brown here B-.
+Positive Confirmation,2,That’s right Chris Black AB+.
+Positive Confirmation,2,Yes Emily White blood type O-.
+Positive Confirmation,2,Correct call me Kevin Grey A-.
+Positive Confirmation,2,Alright Sarah Green AB-.
+Positive Confirmation,2,That’s right Tom Yellow B+.
+Positive Confirmation,2,Okay Alice Blue O+.
+Positive Confirmation,2,Yes I’m Michael Pink A+.
+Positive Confirmation,2,Absolutely that’s me.
+Positive Confirmation,2,For sure that’s correct.
+Positive Confirmation,2,That’s me for sure.
+Positive Confirmation,2,Of course that’s right.
+Positive Confirmation,2,Yeah you got it.
+Negative Confirmation,3,No way not true.
+Negative Confirmation,3,No you’ve got it wrong.
+Negative Confirmation,3,Nope that’s incorrect.
+Negative Confirmation,3,Sorry I don’t think so.
+Negative Confirmation,3,Not really no.
+Negative Confirmation,3,Incorrect sorry.
+Negative Confirmation,3,You’re wrong about that.
+Negative Confirmation,3,Definitely not.
+Negative Confirmation,3,No that’s not my info.
+Negative Confirmation,3,I’m not comfortable sharing that.
+Negative Confirmation,3,No that’s not accurate.
+Negative Confirmation,3,I can’t share that sorry.
+Negative Confirmation,3,No not providing that.
+Negative Confirmation,3,No way no thanks.
+Negative Confirmation,3,No sorry.
+Negative Confirmation,3,No I wont give you my name.
+Negative Confirmation,3,No way i will give you my name
+Negative Confirmation,3,No I wont give you my blood type.
+Negative Confirmation,3,No way i will give you anything
+Small Talk,4,What’s happening with you?
+Small Talk,4,How are things going?
+Small Talk,4,How’s life treating you?
+Small Talk,4,What’s been up with you?
+Small Talk,4,How’s your day going so far?
+Small Talk,4,What’s new in your world?
+Small Talk,4,Been up to anything interesting?
+Small Talk,4,What’s the latest with you?
+Small Talk,4,How’s your day been so far?
+Small Talk,4,What’s your vibe today?
+Small Talk,4,Got anything fun going on?
+Small Talk,4,What’s the word with you?
+Small Talk,4,How’s work these days?
+Small Talk,4,How’s it all going here?
+Small Talk,4,Anything exciting going on?
+Time Enquiry,5,Can you tell me the time now?
+Time Enquiry,5,Do you happen to know the time?
+Time Enquiry,5,What time is it currently?
+Time Enquiry,5,Could you give me the current time?
+Time Enquiry,5,What’s the clock say?
+Time Enquiry,5,Do you know what hour it is?
+Time Enquiry,5,How much time has gone by?
+Time Enquiry,5,How long have we been here?
+Time Enquiry,5,Do you have the time on hand?
+Time Enquiry,5,Can you check the time for me?
+Help,6,I could use some help.
+Help,6,Can you assist me with this?
+Help,6,I’m confused about this can you help?
+Help,6,What do I do here?
+Help,6,I’m stuck and need assistance.
+Help,6,Can you guide me through this?
+Help,6,I’m not sure what to do next.
+Help,6,What should my next step be?
+Help,6,I could use some guidance here.
+Help,6,Can you explain this process?
+Help,6,I’m lost can you help out?
+Help,6,What do you suggest I do?
+Help,6,I need to know what’s next.
+Help,6,Can you lend a hand?
+Help,6,I don’t get this explain it to me?
+Escalation to Human,7,I’d like to speak to a person.
+Escalation to Human,7,Can you transfer me to someone real?
+Escalation to Human,7,Let me talk to a human.
+Escalation to Human,7,I need to speak to a manager.
+Escalation to Human,7,Connect me with your supervisor.
+Escalation to Human,7,I’m done talking to you.
+Escalation to Human,7,Can I get someone else on this?
+Escalation to Human,7,Bring me a support agent.
+Escalation to Human,7,I need help from a person.
+Escalation to Human,7,Can you transfer me to an agent?
+Request Joke,8,Do you know any good jokes?
+Request Joke,8,Can you crack a joke?
+Request Joke,8,I’m in the mood for a laugh.
+Request Joke,8,Tell me something to make me smile.
+Request Joke,8,Got any funny material?
+Request Joke,8,Share a joke with me.
+Request Joke,8,Give me a good laugh.
+Request Joke,8,I’d like to hear a joke.
+Request Joke,8,Do you know a funny story?
+Request Joke,8,Tell me the funniest thing you’ve got.
+Request Joke,8,Can you make me laugh today?
+Request Joke,8,Give me your best joke!
+Request Joke,8,Cheer me up with something funny.
+Request Joke,8,Got any jokes for me?
+Request Joke,8,What’s a funny thing you know?
+Random Nonsense,9,asdfgjklkj
+Random Nonsense,9,qweryuoipas
+Random Nonsense,9,zxvbmnasdf
+Random Nonsense,9,9876543210
+Random Nonsense,9,~!@#$%^&*()+_
+Random Nonsense,9,blah blah again
+Random Nonsense,9,made-up words
+Random Nonsense,9,lorem blah lorem
+Random Nonsense,9,zyxxy
+Random Nonsense,9,yabba dabba yep
+Random Nonsense,9,doot doot yep
+Random Nonsense,9,asdf asdf asf
+Random Nonsense,9,meow ping pong
+Random Nonsense,9,ping ping pong
+Random Nonsense,9,boop bop yep

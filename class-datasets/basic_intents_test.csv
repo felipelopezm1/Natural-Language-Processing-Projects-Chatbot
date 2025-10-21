@@ -1,0 +1,175 @@
+intent,label,text
+Greeting,0,Hello!
+Greeting,0,Hi there.
+Greeting,0,Hey!
+Greeting,0,Good morning.
+Greeting,0,Good afternoon.
+Greeting,0,Good evening.
+Greeting,0,Howdy.
+Greeting,0,Hello there.
+Greeting,0,Hey how's it going?
+Greeting,0,What's up?
+Greeting,0,Hi can I talk to you?
+Greeting,0,Hello I need help.
+Greeting,0,Hi do you have a moment?
+Greeting,0,Hey can I ask something?
+Greeting,0,Hi I’m here.
+Greeting,0,Hello what do I need to do?
+Greeting,0,Hi I’m looking for some information.
+Greeting,0,Hey can you assist me?
+Greeting,0,Hello what’s the process here?
+Greeting,0,Hi I’m ready to start.
+Farewell,1,Bye.
+Farewell,1,Goodbye.
+Farewell,1,Catch you later.
+Farewell,1,I’m leaving now.
+Farewell,1,See you later.
+Farewell,1,Take care.
+Farewell,1,Alright I’m done here.
+Farewell,1,I’ll be back later.
+Farewell,1,Okay I’m out.
+Farewell,1,I need to go now.
+Farewell,1,Thanks see you around.
+Farewell,1,I’m logging off bye.
+Farewell,1,I’ll check in later bye.
+Farewell,1,I’ve got to run goodbye.
+Farewell,1,I’m done for now see you.
+Positive Confirmation,2,That’s correct my name is John Doe and my blood type is A+.
+Positive Confirmation,2,Yes I’m Jane Smith blood type O+.
+Positive Confirmation,2,You got it my name is Alex Brown and I’m B-.
+Positive Confirmation,2,Exactly I’m Chris Black AB+.
+Positive Confirmation,2,Correct my name is Emily White and my blood type is O-.
+Positive Confirmation,2,Yes call me Kevin Grey A-.
+Positive Confirmation,2,That’s right Sarah Green AB-.
+Positive Confirmation,2,Alright my name is Tom Yellow and my blood type is B+.
+Positive Confirmation,2,Okay Alice Blue here O+.
+Positive Confirmation,2,Alright Michael Pink A+.
+Positive Confirmation,2,Yes.
+Positive Confirmation,2,Correct.
+Positive Confirmation,2,That’s me.
+Positive Confirmation,2,Absolutely.
+Positive Confirmation,2,For sure that’s right.
+Negative Confirmation,3,No.
+Negative Confirmation,3,Nope.
+Negative Confirmation,3,That’s wrong.
+Negative Confirmation,3,I don’t think so.
+Negative Confirmation,3,Not really.
+Negative Confirmation,3,No way.
+Negative Confirmation,3,Incorrect.
+Negative Confirmation,3,You’re mistaken.
+Negative Confirmation,3,Not at all.
+Negative Confirmation,3,I’m not giving that information.
+Negative Confirmation,3,No that’s not my name.
+Negative Confirmation,3,I don’t trust this.
+Negative Confirmation,3,No I’m not providing my blood type.
+Negative Confirmation,3,Sorry but no.
+Negative Confirmation,3,No I won’t.
+Negative Confirmation,3,No I won’t give you my name
+Negative Confirmation,3,I am not giving you shit
+Negative Confirmation,3,No I won’t give you my blood type
+Negative Confirmation,3,I am not giving you anything
+Small Talk,4,How’s it going?
+Small Talk,4,What’s up?
+Small Talk,4,How are you?
+Small Talk,4,What’s new?
+Small Talk,4,How’s your day so far?
+Small Talk,4,Anything interesting going on?
+Small Talk,4,How’s work treating you?
+Small Talk,4,Been busy lately?
+Small Talk,4,What’s happening?
+Small Talk,4,How’s life?
+Small Talk,4,What’s your story?
+Small Talk,4,Do you like what you do?
+Small Talk,4,How are things here?
+Small Talk,4,What’s the latest?
+Small Talk,4,How’s the vibe today?
+Time Enquiry,5,What time is it?
+Time Enquiry,5,Do you know the time?
+Time Enquiry,5,Can you give me the time?
+Time Enquiry,5,What’s the current time?
+Time Enquiry,5,What’s the time right now?
+Time Enquiry,5,How long have I been here?
+Time Enquiry,5,How much time has passed?
+Time Enquiry,5,Do you have a clock?
+Time Enquiry,5,What’s the hour?
+Time Enquiry,5,Could you check the time for me?
+Help,6,Can you help me?
+Help,6,I need assistance.
+Help,6,Can you explain this?
+Help,6,I don’t understand.
+Help,6,I’m stuck what should I do?
+Help,6,Could you clarify this?
+Help,6,I’m not sure what’s happening.
+Help,6,What do I need to do here?
+Help,6,I need support.
+Help,6,Can you guide me?
+Help,6,What should I do next?
+Help,6,Can you assist with this?
+Help,6,I’m confused help me out.
+Help,6,Can you point me in the right direction?
+Help,6,I don’t get it can you explain?
+Escalation to Human,7,I want to speak to a human.
+Escalation to Human,7,Can you connect me with someone else?
+Escalation to Human,7,I need a real person.
+Escalation to Human,7,Can I talk to a manager?
+Escalation to Human,7,Get me someone in charge.
+Escalation to Human,7,I don’t want to talk to you anymore.
+Escalation to Human,7,Bring me your supervisor.
+Escalation to Human,7,Can I speak with support?
+Escalation to Human,7,I need human assistance.
+Escalation to Human,7,Transfer me to an agent.
+Request Joke,8,Can you tell me a joke?
+Request Joke,8,Do you have any jokes?
+Request Joke,8,I need a laugh.
+Request Joke,8,Make me laugh!
+Request Joke,8,Got any funny jokes?
+Request Joke,8,Tell me something funny.
+Request Joke,8,Can you share a joke?
+Request Joke,8,I could use some humor.
+Request Joke,8,Do you know a good joke?
+Request Joke,8,Try a joke on me.
+Request Joke,8,Lighten the mood with a joke.
+Request Joke,8,What’s the funniest thing you know?
+Request Joke,8,Cheer me up with a joke.
+Request Joke,8,Tell me a funny one.
+Request Joke,8,I want to hear a joke.
+Random Nonsense,9,asdfghjkl
+Random Nonsense,9,qwertyuiop
+Random Nonsense,9,zxcvbnm
+Random Nonsense,9,1234567890
+Random Nonsense,9,`~!@#$%^&*()
+Random Nonsense,9,blah blah blah
+Random Nonsense,9,random words here
+Random Nonsense,9,lorem ipsum dolor
+Random Nonsense,9,xyzzy
+Random Nonsense,9,yabba dabba doo
+Random Nonsense,9,doot doot
+Random Nonsense,9,asdf asdf asdf
+Random Nonsense,9,meow meow meow
+Random Nonsense,9,ping pong ping
+Random Nonsense,9,boop beep bop
+Random Nonsense,9,dfgsgfhgjh
+Random Nonsense,9,hdkjdshfkj
+Random Nonsense,9,nonsense input
+Random Nonsense,9,blahblahblah123
+Random Nonsense,9,abcdabcd
+Random Nonsense,9,keyboard smash
+Random Nonsense,9,iuhygtfvc
+Random Nonsense,9,mnmnmnmn
+Random Nonsense,9,just typing anything
+Random Nonsense,9,nada nada nada
+Random Nonsense,9,fhqwhgads
+Random Nonsense,9,sdfhsdhfh
+Random Nonsense,9,totally random
+Random Nonsense,9,this is nonsense
+Random Nonsense,9,idk idk idk
+Random Nonsense,9,whats even happening
+Random Nonsense,9,gobbledygook
+Random Nonsense,9,splork
+Random Nonsense,9,nananananana
+Random Nonsense,9,ha ha ha ha ha
+Random Nonsense,9,wubbalubbadubdub
+Random Nonsense,9,zzzzzzzzzzzz
+Random Nonsense,9,randomrandomrandom
+Random Nonsense,9,okokokok
+Random Nonsense,9,testtesttest
